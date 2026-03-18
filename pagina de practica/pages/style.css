@@ -4,6 +4,12 @@ body{
     flex-direction: column;
 }
 
+footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
 #titulo {
     padding-bottom: 20px;
 }
